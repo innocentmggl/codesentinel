@@ -8,10 +8,9 @@ a local Ollama model or a cloud provider (Gemini, OpenAI), selected by a Spring 
 - Hexagonal architecture, with the dependency rules enforced by ArchUnit
 - PostgreSQL + pgvector for optional project context (RAG)
 
-> **Build status.** The domain and application layers were compiled and exercised with a scenario harness
-> (36 checks) in an environment without Maven. The Spring-dependent adapters and the JUnit/ArchUnit tests have
-> **not** been built or run by the author. Run `./mvnw verify` first and treat compile errors against Spring Boot 4 /
-> Spring AI 2.0 APIs as the likeliest friction (see [Known limitations](#known-limitations)).
+> **Build status.** CI builds the project and runs the test suite, including the ArchUnit rules, with `mvn verify`
+> on every push and pull request. To run the same checks locally, use `./mvnw verify`
+> (see [Known limitations](#known-limitations)).
 
 ---
 
